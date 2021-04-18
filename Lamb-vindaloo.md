@@ -1,1 +1,1 @@
-# Lamb vindaloo
+# Ingredients
