@@ -1,6 +1,6 @@
 # Recipes
 
-## Lamb Vindaloo
-## Coconut Chicken Curry
-## Chocolate Banana Mousse
+- [Lamb Vindaloo](https://github.com/MaretIdris/recipes/wiki/Lamb-vindaloo)
+- [Coconut Chicken Curry]
+- [Chocolate Banana Mousse]
 
