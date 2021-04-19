@@ -29,8 +29,9 @@
 2. Heat the pan on medium heat, add the spices, fry until turmeric darkens.
 3. Add garlic and ginger paste and hot sauce.
 4. Heat up the curry sauce in the microwave.
-5. Add yogurt one tablespoon at the time while stirring
-6. Add salt and pepper to taste
+5. Add the lamb stock from the pressure cooker to the pan.
+6. Add yogurt one tablespoon at the time while stirring
+7. Add salt and pepper to taste
 
 ## Prepare
 1. Add lamb (about handful, serves 4 meals) to 3-4 cup containers.
