@@ -37,4 +37,4 @@
 
 ## Prepare
 1. Add chicken (about handful, serves 4 meals) to 3-4 cup glass containers.
-2. Add 1.5 ladels of coconut sauce to the chicken. Let it cook and deep freeze. 
+2. Add 1.5 ladels (1.5 cups) of coconut sauce to the chicken. Let it cool and deep freeze. 
